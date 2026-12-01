@@ -7,7 +7,7 @@ IMAGE = "ghcr.io/yukuhirasoma/kraken-bootstrap:e8214ecd068138dd9a4a1fe8f411dc0ae
 
 with DAG(
     dag_id="kraken_bootstrap",
-    schedule="0 6 * * *",
+    schedule="30 7 * * *",
     start_date=datetime(2026, 11, 1),
     catchup=False,
     default_args={
